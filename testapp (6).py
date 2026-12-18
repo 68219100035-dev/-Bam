@@ -1,4 +1,4 @@
-#สามารถเปลี่ยนชื่อไฟล์ได้ ตรงคำว่า testapp แต่ละต้องตรงกับด้านล่าง
+%%writefile festapp.py
 import streamlit as st
 
 #ตั้งค่าเว็บไซต์
