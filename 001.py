@@ -52,7 +52,7 @@ quantity = st.number_input(
 )
 
 #คำนวณราคาตั๋ว
-price = prices[ticket]
+prices = prices[ticket]
 total = price * quantity
 
 st.write("ราคาต่อถ้วย: ",price,"บาท")
