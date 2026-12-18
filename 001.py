@@ -55,7 +55,7 @@ quantity = st.number_input(
 prices = prices[ticket]
 total = prices * quantity
 
-st.write("ราคาต่อถ้วย: ",price,"บาท")
+st.write("ราคาต่อถ้วย: ",prices,"บาท")
 st.write("จำนวน: ",quantity,"ถ้วย")
 st.subheader(f"ยอดรวม{total:,}บาท")
 st.divider()
