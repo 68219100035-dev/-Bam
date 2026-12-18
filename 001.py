@@ -71,7 +71,7 @@ if st.button("ยืนยันการสั่งซื้อ"):
     st.write("ชื่อผู้ซื้อ:",name)
     st.write("รสชาติ:",ticket)
     st.write("ขนาด:",quantity,"ถ้วย")
-    st.write("ราคาต่อถ้วย:",price,"บาท")
+    st.write("ราคาต่อถ้วย:",prices,"บาท")
 
     st.success(f"ยอดชำระ{total:,}บาท")
 st.caption("Candy C lce Cream")
